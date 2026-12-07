@@ -1,4 +1,23 @@
-/*
-  Переменные для вашего проекта
-  и их переопределение под различные устройства
-*/
+:root {
+    --background: #000028;
+    --text: #f1b2ce;
+    --accent: #ff0070;
+    --accent-text: #000028;
+    --heading: #db00ff;
+    --cover: url("../images/cover-image-dark.png");
+    --shadow: #ff0070;
+    --rec-display: inline;
+}
+
+@media (prefers-color-scheme: light) {
+    :root:not(.theme-dark) {
+        --background: #fff1f7;
+        --text: #353430;
+        --accent: #ff8dcb;
+        --accent-text: #353430;
+        --heading: #ffc2e6;
+        --cover: url("../images/cover-image-light.png");
+        --shadow: #ff8dcb;
+        --rec-display: none;
+    }
+}
